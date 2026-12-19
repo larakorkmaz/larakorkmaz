@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Lara!🩷</h1>
 
 <p align="center">
-  <b>Computer Engineering Student • Game Developer</b>
+  <b>Computer Engineering Student • Indie Game Developer</b>
 </p>
 
 <p align="center">
