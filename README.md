@@ -1,67 +1,62 @@
-<h1 align="center">Hi, I'm Lara! 🩷</h1>
+<h1 align="center">Hi, I'm Lara! 🎀</h1>
+<p align="center">Computer Engineering student · Indie game developer · Creative coder</p>
+<p align="center">♡ A little bit of code, a little bit of art, and a lot of curiosity ♡</p>
 
-<p align="center"><b>Computer Engineering Student • Indie Game Developer</b></p>
-<p align="center">I enjoy building games, interactive applications, and software, combining programming with visual design.</p>
-<p align="center"><a href="mailto:larakorkmaz.dev@gmail.com">Email</a> • <a href="https://www.linkedin.com/in/ece-lara-korkmaz-a2295b37a/">LinkedIn</a></p>
+## 🌷 A little about me
 
-## Currently Building — Mean Beans
+I love making games, creating little worlds in Blender, and turning ideas into interactive experiences. Sometimes I'm working on multiplayer game mechanics, sometimes I'm making a cute pink desktop app, and sometimes I'm just experimenting with a new programming language.
 
-A multiplayer social deduction game in Unity, featuring role-based gameplay, Photon Fusion networking, Vivox voice chat, character customization, and stylized Blender assets.
+## 🫘 My current big project — Mean Beans
 
-The source repository is private while the game is in development.
+A multiplayer social deduction game I'm developing in Unity. I'm working on gameplay roles, networking with Photon Fusion, Vivox voice chat, custom UI and stylized 3D assets. The source code is private while it's in development.
 
-## Projects by Language
+## 🎮 C# & Unity
 
-### C# · Unity
+- [The Locked Room](https://github.com/larakorkmaz/cg-unity-escape-room) — my 3D escape room and computer graphics project. [Play it here!](https://larakorkmaz.github.io/cg-unity-escape-room/)
+- **Mean Beans** — multiplayer social deduction game.
+- **Woman** — psychological horror project with PS1-inspired visuals.
 
-| Project | Description |
-| --- | --- |
-| Mean Beans | Multiplayer social deduction game (in development, private). |
-| [Escape Room](https://github.com/larakorkmaz/cg-unity-escape-room) | 3D puzzle game featuring interactive objects, lighting, and graphics programming. |
-| Woman | First-person psychological horror project with PS1-inspired visuals. |
+## 🍓 JavaScript, HTML & CSS
 
-### JavaScript · HTML · CSS
+- [JavaScript Projects](https://github.com/larakorkmaz/javascript-projects) — little projects I make while learning JavaScript, starting with a calculator and a to-do list.
+- [Website Project](https://github.com/larakorkmaz/lara_tekel_website) — a website built with HTML, CSS and JavaScript.
 
-| Project | Description |
-| --- | --- |
-| [JavaScript Projects](https://github.com/larakorkmaz/javascript-projects) | Small browser applications, including a calculator and a to-do list. |
+## 🐍 Python
 
-### Python
+- [Pink Clock](https://github.com/larakorkmaz/Pink-Clock) — a pink clock, alarm, stopwatch and timer.
+- [Pink Notepad](https://github.com/larakorkmaz/Pink_Notepad) — a multi-tab desktop editor with cute themes.
+- [SignVisionAI](https://github.com/larakorkmaz/SignVisionAI) — experiments with hand tracking, gestures and computer vision.
+- [Python Course](https://github.com/larakorkmaz/PythonCourse) — exercises from my Python learning journey.
 
-| Project | Description |
-| --- | --- |
-| [SignVisionAI](https://github.com/larakorkmaz/SignVisionAI) | Hand landmark capture and dataset preparation for sign language recognition using OpenCV and MediaPipe. |
-| [Pink Clock](https://github.com/larakorkmaz/Pink-Clock) | Clock application. |
-| [Pink Notepad](https://github.com/larakorkmaz/Pink_Notepad) | Notepad application. |
-| [Python Course Projects](https://github.com/larakorkmaz/PythonCourse) | Python programming exercises and projects. |
+## 🗃️ SQL & Python
 
-### SQL · Database Development
+- [GameVault](https://github.com/larakorkmaz/GameVault) — a university team project: a digital game store built with Oracle Database, Python and Flask.
 
-| Project | Description |
-| --- | --- |
-| [GameVault](https://github.com/larakorkmaz/GameVault) | Academic game distribution platform with relational database design and Oracle SQL. |
+## 🕹️ Luau & Roblox Studio
 
-### Luau · Roblox Studio
+- **WaveBreaker** — a zombie survival game with wave systems, inventory and base building.
 
-| Project | Description |
-| --- | --- |
-| WaveBreaker | Zombie survival game featuring enemy waves, inventory, base building, and multiplayer systems. |
+## 🌱 Currently exploring
 
-## Technologies & Tools
+C++ and JavaScript, alongside my ongoing Unity and C# projects.
 
-| Area | Technologies |
-| --- | --- |
-| Game development | Unity, C#, Photon Fusion, Vivox, Roblox Studio, Luau |
-| Programming | Python, JavaScript, SQL |
-| Web development | HTML, CSS, JavaScript |
-| Computer vision | OpenCV, MediaPipe |
-| Design & 3D | Blender, Figma |
-| Version control | Git, GitHub |
+## 🧸 My toolbox
 
-I'm also currently learning C++ and improving my gameplay programming and software development skills.
+<p>
+<img alt="Unity" src="https://img.shields.io/badge/Unity-F8D7E5?style=flat-square&logo=unity&logoColor=333333"/>
+<img alt="C#" src="https://img.shields.io/badge/C%23-F8D7E5?style=flat-square"/>
+<img alt="Python" src="https://img.shields.io/badge/Python-F8D7E5?style=flat-square&logo=python&logoColor=333333"/>
+<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F8D7E5?style=flat-square&logo=javascript&logoColor=333333"/>
+<img alt="SQL" src="https://img.shields.io/badge/SQL-F8D7E5?style=flat-square"/>
+<img alt="Blender" src="https://img.shields.io/badge/Blender-F8D7E5?style=flat-square&logo=blender&logoColor=333333"/>
+<img alt="Figma" src="https://img.shields.io/badge/Figma-F8D7E5?style=flat-square&logo=figma&logoColor=333333"/>
+<img alt="Git" src="https://img.shields.io/badge/Git-F8D7E5?style=flat-square&logo=git&logoColor=333333"/>
+</p>
 
-## Let's Connect
+## 💌 Let's connect
 
-I'm interested in game development internships, software development opportunities, and collaborative projects.
+I'm interested in game development internships, software development and creative collaborations.
 
-<p align="center"><i>Building games and turning ideas into playable systems. ♡</i></p>
+[Email](mailto:larakorkmaz.dev@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ece-lara-korkmaz-a2295b37a/)
+
+<p align="center">Thanks for stopping by my little corner of GitHub! ♡</p>
